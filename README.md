@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=17191c&height=180&section=header&text=Yisak%20Oh&fontColor=e9e6df&fontSize=56&fontAlignY=38&desc=Java-focused%20full-stack%20engineer%20in%20Seoul&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Yisak Oh — Agent base Product engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=17191c&height=180&section=header&text=Yisak%20Oh&fontColor=e9e6df&fontSize=56&fontAlignY=38&desc=Agent%20base%20Product%20engineer%20in%20Seoul&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Yisak Oh — Agent base Product engineer" />
 
 > In a changing era, I believe a developer's strengths now lie in design and communication.
 
